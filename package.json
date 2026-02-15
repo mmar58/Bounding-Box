@@ -1,0 +1,14 @@
+{
+  "name": "com.mmar.boundingbox",
+  "version": "1.0.1",
+  "displayName": "MMAR Bounding Box",
+  "description": "A bounding box package for Unity.",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.splines": "2.8.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mmar58/Bounding-Box"
+  }
+}
